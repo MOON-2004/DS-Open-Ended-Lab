@@ -214,7 +214,3 @@ DS-Open-Ended-Lab/
 ## ⚠️ Interpretation and limitations
 
 The regression model estimates a quantity; the classifier learns a separate binary objective and can disagree with the threshold applied to the estimate. When they disagree, the app keeps both results visible and recommends checking current stock, updated weather and local events before arranging a delivery. The models learn from 2011–2012 historical rentals and may not reflect current demand, unusual events, or actual bicycles in stock. The drop in recall from validation (0.9695) to the later test period (0.8664) shows that performance can change across time — a caution against treating these numbers as fixed guarantees. Observed rental counts are also not direct measurements of unmet demand or inventory.
-
-## 📦 Submission
-
-Project files live in `Semester_7/Data_Science_Lab/Lab_12` within the Git repository. The three browser screenshots are committed under `screenshots/`. Generated model files, virtual environments and private data are excluded via `.gitignore`.
